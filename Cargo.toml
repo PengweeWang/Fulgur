@@ -1,0 +1,21 @@
+[package]
+name = "fulgur"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27"
+egui = "0.27"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "tiff", "ico", "avif-native"] }
+resvg = "0.42"
+usvg = "0.42"
+tiny-skia = "0.11"
+anyhow = "1"
+
+[build-dependencies]
+embed-resource = "2"
+
+[profile.release]
+opt-level = 2
+lto = true
+strip = "symbols"

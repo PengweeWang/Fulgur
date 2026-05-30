@@ -1,0 +1,5 @@
+[env]
+PKG_CONFIG = "E:\\software\\vcpkg\\installed\\x64-windows\\tools\\pkgconf\\pkgconf.exe"
+PKG_CONFIG_PATH = "E:\\software\\vcpkg\\installed\\x64-windows\\lib\\pkgconfig"
+PKG_CONFIG_ALLOW_SYSTEM_CFLAGS = "1"
+DAV1D_LINK_LIBS = "dav1d"
